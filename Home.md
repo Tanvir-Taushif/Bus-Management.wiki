@@ -3,7 +3,7 @@
 ****Software Requirements Specification****
 ****for****
 ****Bus Management System****
-               ****Prepared by Umme Habiba Akhter(2054901083)   ****
+               ****Prepared by Umme Habiba Akhter(2054901083)****
                            ****Tanvir Tausif(2054901059)****
                            ****Waliur Rahman Soykot(2054901068)****
                            ****Mahmudun Nabi(2054901097) ****
