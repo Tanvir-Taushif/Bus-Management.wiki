@@ -1,8 +1,8 @@
-Date/Location: 25-10-2022, ZOOM
+**Date/Location: 25-10-2022, ZOOM**
 
 
 
-Attendees: Tanvir Tausif (TT) , Umme Habiba Akhter (UHA), Shakil Ahmed Rabbi (SAR), Mahmudun Nabi (MN), Waliur Rahman Soykot(WRS)
+**Attendees: Tanvir Tausif (TT) , Umme Habiba Akhter (UHA), Shakil Ahmed Rabbi (SAR), Mahmudun Nabi (MN), Waliur Rahman Soykot(WRS)**
 
 
 
