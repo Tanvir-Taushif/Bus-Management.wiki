@@ -1,11 +1,17 @@
 # SPRINT 1 MEETING AGENDA
 
 
+
+
+
 ## Date/Location: 15-September-2022 at 11:00 PM in ZOOM
 
 
 
-**Information Updates/Reminders**
+
+
+
+Information Updates/Reminders
 =============================
 •	The next 2 weeks, we are going to work on Bup Bus Management Project.
 •	Everyone should be able to use git, github wiki’s, Trello, Slack.
