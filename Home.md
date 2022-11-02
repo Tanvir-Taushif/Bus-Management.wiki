@@ -11,7 +11,7 @@
 ****Bus Management System****
 
               Prepared by Umme Habiba Akhter(2054901083)
-                          Tanvir Tausif(20549010590
+                          Tanvir Tausif(20549010590)
                           Waliur Rahman Soykot(2054901068)
                           Mahmudun Nabi(2054901097) 
                           Shakil Ahmed Rabbi(2054901096)
